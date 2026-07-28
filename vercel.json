@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "buildCommand": "npm install && npm run build",
+  "outputDirectory": ".",
+  "functions": {
+    "api/index.ts": { "maxDuration": 30 }
+  },
+  "rewrites": [
+    { "source": "/api/data", "destination": "/api/index.ts" },
+    { "source": "/api/income", "destination": "/api/index.ts" },
+    { "source": "/api/withdraw", "destination": "/api/index.ts" },
+    { "source": "/api/sync", "destination": "/api/index.ts" },
+    { "source": "/api/(.*)", "destination": "/api/index.ts" }
+  ]
+}
